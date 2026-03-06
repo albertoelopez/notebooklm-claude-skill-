@@ -1,3 +1,9 @@
+<div align="center">
+  <img src="docs/images/hero-banner.svg" alt="NotebookLM Claude Skill" width="100%"/>
+</div>
+
+<br/>
+
 # NotebookLM Claude Code Skill
 
 A Claude Code skill for full programmatic automation of Google NotebookLM — including capabilities not available in the web UI.
